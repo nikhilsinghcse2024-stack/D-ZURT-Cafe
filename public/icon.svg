@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#2A1A14"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="none" stroke="#C58B4E" stroke-width="6" stroke-opacity="0.7"/>
+  <path d="M180 185c0-18 14-32 32-32s32 14 32 32M256 175c0-20 14-36 32-36M140 245h196c0 88-44 138-98 138s-98-50-98-138z" fill="none" stroke="#C58B4E" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M336 266h24c28 0 46 18 46 42s-18 42-46 42h-32" fill="none" stroke="#C58B4E" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="440" text-anchor="middle" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#F6EFE6" letter-spacing="6">D'ZURT</text>
+</svg>

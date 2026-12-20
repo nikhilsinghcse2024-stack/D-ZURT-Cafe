@@ -1,0 +1,6 @@
+{
+  "name": "D'ZURT Cafe",
+  "description": "D'ZURT Cafe in Kamla Nagar, Agra — 100% pure vegetarian boutique cafe offering pasta, hot chocolate, momos, shakes, waffles, and brownies. Sip. Savour. Stay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
